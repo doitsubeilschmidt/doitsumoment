@@ -22,11 +22,7 @@
 
 <h1 align="center">𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍</h1>
 <p align="center">
-    NAME — [Nickname]
-    <br>
-    PRONOUNS — [Pronouns]
-    <br>
-    TIMEZONE — [Timezone]
+    Hi! I'm Vanity! also known as Van, Doitsu or Germany! [no I do not want you calling me verity /j]
 </p>
 
 <p align="center">
