@@ -22,7 +22,7 @@
 
 <h1 align="center">𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍</h1>
 <p align="center">
-    Hi! I'm Vanity! also known as Van, Doitsu or Germany! [no I do not want you calling me verity /j]
+    Hi! I'm Vanity! also known as Van, Doitsu or Germany! [no I do not want you calling me verity /j]. I go by any and all pronouns and I am Indonesian (WIB)
 </p>
 
 <p align="center">
